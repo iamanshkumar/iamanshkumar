@@ -23,7 +23,7 @@ Full-stack booking platform with separate attendee, organizer and admin dashboar
 - Enforced role-based access in middleware on every route
 - Booking flow: tiered tickets with seat limits, fixed/percentage coupons with per-user limits, tax calculation, and cancellations that release seats back to inventory
 - Organizer/admin tools: bulk CSV import/export, email verification, and an admin panel for email, CAPTCHA and maintenance mode
-[Repository](https://github.com/iamanshkumar/book-my-event) 
+[Repository](https://github.com/iamanshkumar/book-my-event) · [Live](https://events-booking.netxcent.com/)
  
 **Campus Eye: Placement Tracking Platform**
 Placement platform with role-based access for students and administrators.
